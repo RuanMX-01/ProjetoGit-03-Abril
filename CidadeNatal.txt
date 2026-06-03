@@ -1,3 +1,14 @@
-Goioxi, Minha cidade natal.
- -Uma peque cidade ao Oeste de Guarapuava, com cerca de 5-6 mil habitantes,
-é uma cidade muito agradável de se viver.
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CidadeNatal</title>
+</head>
+<body>
+    <h2>Goioxim, Minha cidade natal.</h2>
+ <p>-Uma peque cidade ao Oeste de Guarapuava, com cerca de 5-6 mil habitantes,
+é uma cidade muito agradável de se viver.</p>
+    
+</body>
+</html>
